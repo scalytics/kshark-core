@@ -7,7 +7,7 @@ toolchain go1.26.11
 require (
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/segmentio/kafka-go v0.4.51
-	go.mongodb.org/mongo-driver/v2 v2.10.0
+	go.mongodb.org/mongo-driver/v2 v2.10.1
 	gopkg.in/yaml.v3 v3.0.1
 )
 
